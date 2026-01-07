@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Help Desk - AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Animation -->
+<div class="bg-animation">
+  <div class="circle circle-1"></div>
+  <div class="circle circle-2"></div>
+  <div class="circle circle-3"></div>
+</div>
+
+<div class="chat-container">
+  <!-- Chat Wrapper -->
+  <div class="chat-wrapper">
+    
+    <!-- Chat Header -->
+    <div class="chat-header">
+      <div class="header-content">
+        <div class="bot-avatar">
+          <div class="avatar-icon">🎓</div>
+          <div class="status-dot"></div>
+        </div>
+        <div class="header-text">
+          <h2>College Help Desk</h2>
+          <span class="status-text">AI Assistant • Online</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="toggleInfo()">ℹ️</button>
+        <button class="icon-btn" onclick="clearChat()">🗑️</button>
+      </div>
+    </div>
+
+    <!-- Quick Actions Bar -->
+    <div class="quick-actions" id="quickActions">
+      <button class="quick-btn" onclick="quickAsk('admissions')">
+        <span class="quick-icon">📝</span>
+        <span>Admissions</span>
+      </button>
+      <button class="quick-btn" onclick="quickAsk('placements')">
+        <span class="quick-icon">💼</span>
+        <span>Placements</span>
+      </button>
+      <button class="quick-btn" onclick="quickAsk('hostel')">
+        <span class="quick-icon">🏠</span>
+        <span>Hostel</span>
+      </button>
+      <button class="quick-btn" onclick="quickAsk('fees')">
+        <span class="quick-icon">💰</span>
+        <span>Fees</span>
+      </button>
+    </div>
+
+    <!-- Chat Body -->
+    <div class="chat-body" id="chatBody">
+      <div class="welcome-message">
+        <div class="welcome-icon">👋</div>
+        <h3>Welcome to College Help Desk!</h3>
+        <p>I'm your AI-powered assistant ready to help you with:</p>
+        <div class="feature-tags">
+          <span class="tag">📚 Admissions</span>
+          <span class="tag">🎯 Departments</span>
+          <span class="tag">💼 Placements</span>
+          <span class="tag">🏠 Hostels</span>
+          <span class="tag">💰 Fees</span>
+          <span class="tag">📖 Library</span>
+          <span class="tag">🎉 Events</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Typing Indicator (Hidden by default) -->
+    <div class="typing-indicator" id="typingIndicator" style="display: none;">
+      <div class="typing-dot"></div>
+      <div class="typing-dot"></div>
+      <div class="typing-dot"></div>
+    </div>
+
+    <!-- Chat Input -->
+    <div class="chat-input">
+      <button class="attach-btn" title="More options">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="1"/><circle cx="12" cy="5" r="1"/><circle cx="12" cy="19" r="1"/>
+        </svg>
+      </button>
+      <input 
+        type="text" 
+        id="userInput" 
+        placeholder="Type your question here..." 
+        onkeypress="handleKeyPress(event)"
+      />
+      <button class="send-btn" onclick="sendMessage()" id="sendBtn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Info Panel -->
+  <div class="info-panel" id="infoPanel">
+    <div class="info-content">
+      <h3>💡 Tips for Better Answers</h3>
+      <ul>
+        <li>Ask specific questions about admissions, placements, or facilities</li>
+        <li>Use keywords like "departments", "fees", "library", "events"</li>
+        <li>Try the quick action buttons for instant answers</li>
+      </ul>
+      <div class="info-stats">
+        <div class="stat-item">
+          <div class="stat-value" id="msgCount">0</div>
+          <div class="stat-label">Messages</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">24/7</div>
+          <div class="stat-label">Available</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
