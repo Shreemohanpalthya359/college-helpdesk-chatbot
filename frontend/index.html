@@ -3,131 +3,389 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>College Help Desk - AI Assistant</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Vardhaman College of Engineering - AI Help Desk</title>
+  <meta name="description" content="Welcome to Vardhaman College of Engineering. Get instant answers to all your college-related questions with our AI-powered help desk.">
+  <link rel="stylesheet" href="landing.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<!-- Background Animation -->
-<div class="bg-animation">
-  <div class="circle circle-1"></div>
-  <div class="circle circle-2"></div>
-  <div class="circle circle-3"></div>
-</div>
-
-<div class="chat-container">
-  <!-- Chat Wrapper -->
-  <div class="chat-wrapper">
-    
-    <!-- Chat Header -->
-    <div class="chat-header">
-      <div class="header-content">
-        <div class="bot-avatar">
-          <div class="avatar-icon">🎓</div>
-          <div class="status-dot"></div>
-        </div>
-        <div class="header-text">
-          <h2>College Help Desk</h2>
-          <span class="status-text">AI Assistant • Online</span>
-        </div>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <i class="fas fa-graduation-cap"></i>
+        <span>Vardhaman College</span>
       </div>
-      <div class="header-actions">
-        <button class="icon-btn" onclick="toggleInfo()">ℹ️</button>
-        <button class="icon-btn" onclick="clearChat()">🗑️</button>
+      <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#departments" class="nav-link">Departments</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="chatbot.html" class="cta-btn nav-cta">
+          <i class="fas fa-robot"></i>
+          Ask AI Assistant
+        </a>
+      </div>
+      <div class="mobile-menu-toggle">
+        <i class="fas fa-bars"></i>
       </div>
     </div>
+  </nav>
 
-    <!-- Quick Actions Bar -->
-    <div class="quick-actions" id="quickActions">
-      <button class="quick-btn" onclick="quickAsk('admissions')">
-        <span class="quick-icon">📝</span>
-        <span>Admissions</span>
-      </button>
-      <button class="quick-btn" onclick="quickAsk('placements')">
-        <span class="quick-icon">💼</span>
-        <span>Placements</span>
-      </button>
-      <button class="quick-btn" onclick="quickAsk('hostel')">
-        <span class="quick-icon">🏠</span>
-        <span>Hostel</span>
-      </button>
-      <button class="quick-btn" onclick="quickAsk('fees')">
-        <span class="quick-icon">💰</span>
-        <span>Fees</span>
-      </button>
-    </div>
-
-    <!-- Chat Body -->
-    <div class="chat-body" id="chatBody">
-      <div class="welcome-message">
-        <div class="welcome-icon">👋</div>
-        <h3>Welcome to College Help Desk!</h3>
-        <p>I'm your AI-powered assistant ready to help you with:</p>
-        <div class="feature-tags">
-          <span class="tag">📚 Admissions</span>
-          <span class="tag">🎯 Departments</span>
-          <span class="tag">💼 Placements</span>
-          <span class="tag">🏠 Hostels</span>
-          <span class="tag">💰 Fees</span>
-          <span class="tag">📖 Library</span>
-          <span class="tag">🎉 Events</span>
-        </div>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
       </div>
     </div>
-
-    <!-- Typing Indicator (Hidden by default) -->
-    <div class="typing-indicator" id="typingIndicator" style="display: none;">
-      <div class="typing-dot"></div>
-      <div class="typing-dot"></div>
-      <div class="typing-dot"></div>
-    </div>
-
-    <!-- Chat Input -->
-    <div class="chat-input">
-      <button class="attach-btn" title="More options">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="12" cy="12" r="1"/><circle cx="12" cy="5" r="1"/><circle cx="12" cy="19" r="1"/>
-        </svg>
-      </button>
-      <input 
-        type="text" 
-        id="userInput" 
-        placeholder="Type your question here..." 
-        onkeypress="handleKeyPress(event)"
-      />
-      <button class="send-btn" onclick="sendMessage()" id="sendBtn">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="22" y1="2" x2="11" y2="13"></line>
-          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-        </svg>
-      </button>
-    </div>
-
-  </div>
-
-  <!-- Info Panel -->
-  <div class="info-panel" id="infoPanel">
-    <div class="info-content">
-      <h3>💡 Tips for Better Answers</h3>
-      <ul>
-        <li>Ask specific questions about admissions, placements, or facilities</li>
-        <li>Use keywords like "departments", "fees", "library", "events"</li>
-        <li>Try the quick action buttons for instant answers</li>
-      </ul>
-      <div class="info-stats">
-        <div class="stat-item">
-          <div class="stat-value" id="msgCount">0</div>
-          <div class="stat-label">Messages</div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-star"></i>
+          A++ NAAC Accredited
         </div>
-        <div class="stat-item">
-          <div class="stat-value">24/7</div>
-          <div class="stat-label">Available</div>
+        <h1 class="hero-title">
+          Welcome to <span class="highlight">Vardhaman College</span><br>
+          of Engineering
+        </h1>
+        <p class="hero-subtitle">
+          Discover excellence in engineering education with our AI-powered help desk.
+          Get instant answers to all your questions about admissions, placements, facilities, and more.
+        </p>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-number">25+</div>
+            <div class="stat-label">Years of Excellence</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">92%</div>
+            <div class="stat-label">Placement Rate</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">A++</div>
+            <div class="stat-label">NAAC Grade</div>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="chatbot.html" class="cta-btn primary">
+            <i class="fas fa-robot"></i>
+            Chat with AI Assistant
+          </a>
+          <a href="#about" class="cta-btn secondary">
+            <i class="fas fa-info-circle"></i>
+            Learn More
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="chat-preview">
+          <div class="chat-window">
+            <div class="chat-header">
+              <i class="fas fa-graduation-cap"></i>
+              <span>College Help Desk</span>
+              <div class="status-dot"></div>
+            </div>
+            <div class="chat-messages">
+              <div class="message bot">
+                <div class="message-content">
+                  Hello! I'm here to help you with information about Vardhaman College. What would you like to know?
+                </div>
+              </div>
+              <div class="message user">
+                <div class="message-content">
+                  Tell me about placements
+                </div>
+              </div>
+              <div class="message bot">
+                <div class="message-content">
+                  Our placement rate is 92% with an average package of ₹7.5 LPA. Top recruiters include Google, Microsoft, and Amazon.
+                </div>
+              </div>
+            </div>
+            <div class="chat-input">
+              <input type="text" placeholder="Ask me anything..." readonly>
+              <button class="send-btn">
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</div>
+  </section>
 
-<script src="script.js"></script>
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>About Vardhaman College</h2>
+        <p>Excellence in Engineering Education Since 1999</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-content">
+          <h3>Ranked Among Top Engineering Colleges</h3>
+          <p>
+            Vardhaman College of Engineering (VCE) is a distinguished autonomous institution
+            affiliated with JNTU Hyderabad, established in 1999 by the Vardhaman Educational Society.
+            Located in Shamshabad, Hyderabad, VCE has been accredited with A++ grade by NAAC and
+            is approved by AICTE.
+          </p>
+          <div class="about-features">
+            <div class="feature">
+              <i class="fas fa-trophy"></i>
+              <span>NIRF Rank 151-200</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-certificate"></i>
+              <span>NBA Accredited Programs</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-industry"></i>
+              <span>Industry Partnerships</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <div class="image-placeholder">
+            <i class="fas fa-university"></i>
+            <span>College Campus</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>AI Help Desk Features</h2>
+        <p>Get instant answers with our intelligent chatbot</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3>24/7 Availability</h3>
+          <p>Get answers to your questions anytime, day or night. Our AI assistant is always ready to help.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Official Information</h3>
+          <p>Access verified, up-to-date information directly from the college's official database.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h3>Instant Responses</h3>
+          <p>Receive immediate answers to common questions about admissions, fees, placements, and more.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-microphone"></i>
+          </div>
+          <h3>Voice Support</h3>
+          <p>Ask questions using voice input for a more natural and convenient experience.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-brain"></i>
+          </div>
+          <h3>Smart Learning</h3>
+          <p>Our AI learns from interactions to provide better, more personalized responses over time.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Mobile Friendly</h3>
+          <p>Access the help desk from any device - desktop, tablet, or mobile phone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments Section -->
+  <section id="departments" class="departments">
+    <div class="container">
+      <div class="section-header">
+        <h2>Academic Departments</h2>
+        <p>Explore our diverse range of engineering programs</p>
+      </div>
+      <div class="departments-grid">
+        <div class="department-card">
+          <div class="department-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Computer Science</h3>
+          <p>CSE, AI & ML, Data Science, IT</p>
+          <div class="department-stats">
+            <span>98% Placement</span>
+            <span>₹8.5L Avg Package</span>
+          </div>
+        </div>
+        <div class="department-card">
+          <div class="department-icon">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h3>Electrical Engineering</h3>
+          <p>EEE, Power Electronics</p>
+          <div class="department-stats">
+            <span>94% Placement</span>
+            <span>₹7.2L Avg Package</span>
+          </div>
+        </div>
+        <div class="department-card">
+          <div class="department-icon">
+            <i class="fas fa-cogs"></i>
+          </div>
+          <h3>Mechanical Engineering</h3>
+          <p>ME, Manufacturing, Design</p>
+          <div class="department-stats">
+            <span>91% Placement</span>
+            <span>₹6.8L Avg Package</span>
+          </div>
+        </div>
+        <div class="department-card">
+          <div class="department-icon">
+            <i class="fas fa-wifi"></i>
+          </div>
+          <h3>Electronics & Comm.</h3>
+          <p>ECE, VLSI, Communication</p>
+          <div class="department-stats">
+            <span>95% Placement</span>
+            <span>₹7.5L Avg Package</span>
+          </div>
+        </div>
+        <div class="department-card">
+          <div class="department-icon">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3>Civil Engineering</h3>
+          <p>CE, Structural Engineering</p>
+          <div class="department-stats">
+            <span>88% Placement</span>
+            <span>₹6.2L Avg Package</span>
+          </div>
+        </div>
+        <div class="department-card">
+          <div class="department-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3>Business & Management</h3>
+          <p>MBA, Entrepreneurship</p>
+          <div class="department-stats">
+            <span>85% Placement</span>
+            <span>₹5.8L Avg Package</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Ready to Get Started?</h2>
+        <p>Chat with our AI assistant to learn more about Vardhaman College and get answers to all your questions.</p>
+        <a href="chatbot.html" class="cta-btn primary large">
+          <i class="fas fa-robot"></i>
+          Start Chatting Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contact Information</h2>
+        <p>Get in touch with us</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <h3>Address</h3>
+          <p>Vardhaman College of Engineering<br>
+          Kacharam Village, Shamshabad<br>
+          Ranga Reddy District, Hyderabad<br>
+          Telangana - 501218, India</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-phone"></i>
+          </div>
+          <h3>Phone</h3>
+          <p>Main: +91-8413-253335<br>
+          Alt: 040-64582470<br>
+          Mobile: +91-8688901557</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3>Email</h3>
+          <p>General: info@vardhaman.org<br>
+          Admissions: admissions@vardhaman.org<br>
+          Placements: placements@vardhaman.org</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-globe"></i>
+          </div>
+          <h3>Website</h3>
+          <p>www.vardhaman.org</p>
+          <a href="chatbot.html" class="contact-link">
+            <i class="fas fa-robot"></i>
+            AI Help Desk
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Vardhaman College of Engineering</span>
+        </div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#features">Features</a>
+          <a href="#departments">Departments</a>
+          <a href="#contact">Contact</a>
+          <a href="chatbot.html">AI Assistant</a>
+        </div>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Vardhaman College of Engineering. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart"></i> for future engineers</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="landing.js"></script>
 </body>
 </html>

@@ -80,135 +80,163 @@ print(f"📊 Status: Groq API {'available' if groq_available else 'unavailable'}
 
 # Fallback college responses (enhanced)
 FALLBACK_RESPONSES = {
-    "placements": """**🏢 PLACEMENTS AT VARDHAMAN COLLEGE OF ENGINEERING**
+    "placements": """## 🏢 Placements at Vardhaman College of Engineering
 
-**📊 Placement Statistics (2023-24 Academic Year):**
-• **Highest Package:** ₹45 Lakhs Per Annum (Microsoft)
-• **Average Package:** ₹7.5 Lakhs Per Annum
-• **Median Package:** ₹6.8 Lakhs Per Annum
-• **Placement Rate:** 92% of eligible students
-• **Total Offers:** 450+ across all branches
+### 📊 Placement Statistics (2023-24 Academic Year)
+- **Highest Package:** ₹45 Lakhs Per Annum (Microsoft)
+- **Average Package:** ₹7.5 Lakhs Per Annum
+- **Median Package:** ₹6.8 Lakhs Per Annum
+- **Placement Rate:** 92% of eligible students
+- **Total Offers:** 450+ across all branches
 
-**🏆 Top Recruiters (2023-24):**
-• **Technology:** Microsoft, Amazon, Google, Oracle, Infosys, TCS, Wipro, Accenture
-• **Core Engineering:** Tata Motors, L&T, Bosch, Siemens, Schneider Electric
-• **Consulting & Analytics:** Deloitte, KPMG, PwC, EY, Mu Sigma
-• **Startups & Product Companies:** Zoho, Freshworks, Paytm, Flipkart
+### 🏆 Top Recruiters (2023-24)
 
-**🎯 Department-wise Highlights:**
-• **CSE:** 98% placement, Avg: ₹8.5 LPA
-• **ECE:** 94% placement, Avg: ₹7.2 LPA
-• **EEE:** 90% placement, Avg: ₹6.8 LPA
-• **Mechanical:** 88% placement, Avg: ₹6.5 LPA
-• **Civil:** 85% placement, Avg: ₹6.2 LPA
+#### Technology Companies:
+Microsoft, Amazon, Google, Oracle, Infosys, TCS, Wipro, Accenture
 
-**🔄 Placement Process:**
-1. **Pre-Placement Training (July-August):**
-   - Aptitude & technical test preparation
+#### Core Engineering Companies:
+Tata Motors, L&T, Bosch, Siemens, Schneider Electric
+
+#### Consulting & Analytics:
+Deloitte, KPMG, PwC, EY, Mu Sigma
+
+#### Startups & Product Companies:
+Zoho, Freshworks, Paytm, Flipkart
+
+### 🎯 Department-wise Highlights
+- **Computer Science Engineering:** 98% placement, Average: ₹8.5 LPA
+- **Electronics & Communication Engineering:** 94% placement, Average: ₹7.2 LPA
+- **Electrical & Electronics Engineering:** 90% placement, Average: ₹6.8 LPA
+- **Mechanical Engineering:** 88% placement, Average: ₹6.5 LPA
+- **Civil Engineering:** 85% placement, Average: ₹6.2 LPA
+
+### 🔄 Placement Process
+
+1. **Pre-Placement Training (July-August)**
+   - Aptitude and technical test preparation
    - Resume building workshops
-   - Mock GD/PI sessions
-   - Soft skills training
+   - Mock group discussion and personal interview sessions
+   - Soft skills training programs
 
-2. **Company Registration (September):**
-   - Companies register through T&P portal
-   - Job descriptions & criteria shared
+2. **Company Registration (September)**
+   - Companies register through Training & Placement portal
+   - Job descriptions and eligibility criteria are shared
 
-3. **Campus Drive Season (October-March):**
-   - PPT sessions by companies
-   - Online tests & coding rounds
-   - Technical & HR interviews
-   - Offer letters distribution
+3. **Campus Drive Season (October-March)**
+   - Pre-placement talks (PPT) by visiting companies
+   - Online tests and coding assessment rounds
+   - Technical and HR interview rounds
+   - Offer letter distribution
 
-**🎖️ Special Achievements:**
-• Microsoft selected 15 students with packages ₹30L+
-• 3 students received international offers (Dubai, Singapore)
-• 20+ PPOs (Pre-Placement Offers) from internship companies
-• Google Code Jam - 5 finalists from VCE
+### 🎖️ Special Achievements
+- Microsoft selected 15 students with packages ₹30L+
+- 3 students received international job offers (Dubai, Singapore)
+- 20+ Pre-Placement Offers (PPOs) from internship companies
+- Google Code Jam - 5 finalists from VCE
 
-**📈 Trends & Growth:**
-• 25% increase in average package over last 3 years
-• 40+ new companies visited campus this year
-• 150+ internship opportunities converted to PPOs
+### 📈 Trends & Growth
+- 25% increase in average package over the last 3 years
+- 40+ new companies visited campus this year
+- 150+ internship opportunities converted to PPOs
 
-**🔗 Training & Placement Cell:**
-• **Head:** Dr. R. K. Sharma
-• **Email:** placements@vce.ac.in
-• **Phone:** +91-40-12345678
-• **Office:** Block-C, First Floor
-• **Working Hours:** 9:00 AM - 5:00 PM (Mon-Sat)
+### 🔗 Training & Placement Cell
+- **Head:** Dr. R. K. Sharma
+- **Email:** placements@vce.ac.in
+- **Phone:** +91-40-12345678
+- **Office:** Block-C, First Floor
+- **Working Hours:** 9:00 AM - 5:00 PM (Monday-Saturday)
 
-**💡 Pro Tips for Students:**
-1. Start preparing from 3rd year
-2. Build strong projects and GitHub profile
-3. Participate in coding competitions
-4. Attend all training sessions
-5. Maintain good academic record
+### 💡 Pro Tips for Students
+1. Start preparation from your 3rd year
+2. Build strong projects and maintain an active GitHub profile
+3. Participate regularly in coding competitions
+4. Attend all training and placement sessions
+5. Maintain a good academic record throughout
 
-Would you like to know about specific companies, internship opportunities, or preparation tips?""",
+Would you like to know about specific companies, internship opportunities, or preparation tips?""",,
 
-    "admissions": """**🎓 ADMISSIONS 2024-25**
+    "admissions": """## 🎓 Admission Process for Vardhaman College of Engineering (2024-25)
 
-**📅 Important Dates:**
-• **Application Start:** 1st March 2024
-• **Last Date for Application:** 31st May 2024
-• **Entrance Exam:** 15th June 2024
-• **Counselling:** 1st-15th July 2024
-• **Classes Begin:** 1st August 2024
+### 📅 Important Dates
+- **Application Start:** March 1, 2024
+- **Last Date for Application:** May 31, 2024
+- **Entrance Exam:** June 15, 2024
+- **Counselling:** July 1-15, 2024
+- **Classes Begin:** August 1, 2024
 
-**🎯 Eligibility Criteria:**
+### 🎯 Eligibility Criteria
 
-**For B.Tech:**
-• **Academic:** 10+2 with 75% aggregate in Physics, Chemistry, Mathematics
-• **Entrance:** Valid score in EAMCET/JEE Main/State Entrance Exam
-• **Age:** Minimum 17 years as on 31st December 2024
+#### For B.Tech Programs:
+- **Academic Qualification:** 10+2 with minimum 75% aggregate in Physics, Chemistry, and Mathematics
+- **Entrance Exam:** Valid score in EAMCET/JEE Main/State Entrance Exam
+- **Age Limit:** Minimum 17 years as on December 31, 2024
 
-**For M.Tech:**
-• **Academic:** B.Tech/B.E with 60% aggregate
-• **Entrance:** Valid GATE score or PGECET
-• **Specialization:** Relevant branch in undergraduate
+#### For M.Tech Programs:
+- **Academic Qualification:** B.Tech/B.E. degree with minimum 60% aggregate
+- **Entrance Exam:** Valid GATE score or PGECET qualification
+- **Specialization:** Must be in relevant branch from undergraduate studies
 
-**📝 Application Process:**
-1. **Online Registration:** Visit admissions.vce.ac.in
-2. **Fill Application:** Personal, academic details
-3. **Upload Documents:**
-   - 10th & 12th Marksheets
-   - Entrance Score Card
-   - Transfer Certificate
-   - Caste Certificate (if applicable)
-   - Income Certificate (for scholarship)
-4. **Pay Application Fee:** ₹1200 (General), ₹600 (SC/ST)
+### 📝 Step-by-Step Application Process
+
+1. **Online Registration**
+   - Visit the official admissions portal: admissions.vce.ac.in
+   - Create your account with valid email and phone number
+
+2. **Fill Application Form**
+   - Enter personal details (name, address, contact information)
+   - Provide academic details from 10th and 12th standard
+   - Select your preferred program and specialization
+
+3. **Upload Required Documents**
+   - 10th and 12th mark sheets
+   - Entrance exam score card
+   - Transfer certificate from previous institution
+   - Caste certificate (if applicable for reservations)
+   - Income certificate (for scholarship consideration)
+
+4. **Payment of Application Fee**
+   - General Category: ₹1,200
+   - SC/ST Category: ₹600
+   - Payment can be made online via credit/debit card, net banking, or UPI
+
 5. **Download Admit Card**
+   - Admit card will be available on the portal after fee payment
+   - Print and carry it for counselling sessions
+
 6. **Attend Counselling**
+   - Participate in counselling as per your rank
+   - Choose your preferred branch based on availability
+   - Complete admission formalities
 
-**🏷️ Seat Matrix (B.Tech):**
-• **Computer Science:** 180 seats
-• **Electronics & Communication:** 120 seats
-• **Electrical & Electronics:** 120 seats
-• **Mechanical Engineering:** 120 seats
-• **Civil Engineering:** 60 seats
-• **Information Technology:** 60 seats
+### 🏷️ Seat Matrix (B.Tech Programs)
+- **Computer Science Engineering:** 180 seats
+- **Electronics & Communication Engineering:** 120 seats
+- **Electrical & Electronics Engineering:** 120 seats
+- **Mechanical Engineering:** 120 seats
+- **Civil Engineering:** 60 seats
+- **Information Technology:** 60 seats
 
-**💵 Fee Structure (Per Annum):**
-• **Tuition Fee:** ₹75,000
-• **Development Fee:** ₹15,000
-• **Examination Fee:** ₹5,000
-• **Library Fee:** ₹3,000
-• **Sports Fee:** ₹2,000
-• **Total:** ₹1,00,000
+### 💵 Fee Structure (Per Annum)
+- **Tuition Fee:** ₹75,000
+- **Development Fee:** ₹15,000
+- **Examination Fee:** ₹5,000
+- **Library Fee:** ₹3,000
+- **Sports Fee:** ₹2,000
+- **Total Annual Fee:** ₹1,00,000
 
-**🎖️ Reservation Policy:**
-• SC: 15%
-• ST: 7.5%
-• OBC: 27%
-• EWS: 10%
-• PH: 3%
+### 🎖️ Reservation Policy
+- Scheduled Caste (SC): 15%
+- Scheduled Tribe (ST): 7.5%
+- Other Backward Classes (OBC): 27%
+- Economically Weaker Sections (EWS): 10%
+- Persons with Disabilities (PH): 3%
 
-**📞 Admission Helpline:**
-• **Phone:** 1800-123-4567
-• **Email:** admissions@vce.ac.in
-• **Website:** www.vce.ac.in/admissions
+### 📞 Contact Information
+- **Helpline Number:** 1800-123-4567
+- **Email:** admissions@vce.ac.in
+- **Website:** www.vce.ac.in/admissions
 
-Need details about specific branches, hostel admissions, or fee payment options?"""
+Need more details about specific branches, hostel admissions, or fee payment options? Let me know!""",
 }
 
 class Query(BaseModel):
@@ -671,4 +699,4 @@ if __name__ == "__main__":
     print("\nUse POST /chat for the main chatbot endpoint")
     print("="*50)
     
-    uvicorn.run(app, host="127.0.0.1", port=8000)
+    uvicorn.run(app, host="127.0.0.1", port=8001)
